@@ -16,6 +16,7 @@ Tagline: **"I design AI that sharpens people’s judgment."** Leader card (Profi
 | Chronicle | Asteria's visual layer: every AI coding session as a quest; its own card on purpose (Austin, 2026-11-06) | screenshot of the public page (fictional data) | doriru89.github.io/asteria/chronicle.html | `doriru89/asteria` · MIT |
 | WiseShopper | open-source Claude Code skill (`/shop`) | screenshot of the public demo | live demo at doriru89.github.io/wiseshopper/demo/shop-workflow.html (Pages enabled 2026-11-06) | `doriru89/wiseshopper` (was `shop-skill`; GitHub redirects) · MIT |
 | Resale Hub | open-source Claude Code plugin (`/resale`); no money totals on purpose (Austin, 2026-11-16) | two frames from the demo film (own photos and 2026 records) | animated demo at doriru89.github.io/resale-hub | `doriru89/resale-hub` · MIT |
+| Betrayal GM | phone app for his game group; AI referee over two secret books | frame from the demo recording (the table photo shows friends' hands: not used) | live demo at doriru89.github.io/betrayal-gm-demo/play.html; page at doriru89.github.io/betrayal-gm-demo | `doriru89/betrayal-gm-demo` · fan project, no official rule text |
 | Ride Compare | Android utility, public repo | schematic (`src/ridecompare.html`) | GitHub repo | `doriru89/ride-compare` · MIT |
 | Artopath | personal media library | real screenshot | live demo `doriru89.github.io/artopath/` (API on Cloud Run) | public (`doriru89/artopath`) |
 

@@ -112,6 +112,21 @@ export const PROJECTS = [
     imageNote: 'Frames from the demo film: my own photos and 2026 records.',
     demoUrl: 'https://doriru89.github.io/resale-hub/' },
 
+  // 2026-12-06: Betrayal GM, public demo at doriru89.github.io/betrayal-gm-demo (page + play.html); copy from its README. The pill opens the live demo, whose header links back to the page.
+  { id: 'betrayal', name: 'Betrayal GM', kicker: 'Phone app for my board game group · one AI referee, two secret books',
+    title: 'One AI referee reads both secret books; each phone shows only its own side',
+    impact: 'Three phones, one room · rulings cite the rule and keep the other side’s secrets · a 47-second recording and a live demo',
+    description: 'In Betrayal at House on the Hill one player turns traitor halfway through, and from then on each side plays from a book the other must not see, so no player can settle a rules dispute. My friends play with this app: each phone reads its own book, asks the referee privately, calls a table ruling that lands on every phone, and shares dice, traits and cards.',
+    details: [
+      'The referee gives the same sentence whether the hidden answer is yes or no, so a ruling never leaks the other book',
+      'The live demo is the real front end with a stand-in server in the browser: three phone frames share one room through localStorage',
+      'Pre-written answers by default; paste your own Anthropic key and it answers anything about the sample haunt, written for the demo',
+    ],
+    tech: ['Vanilla JS', 'Python server', 'Claude Code', 'Playwright + Remotion'],
+    year: '2026', role: 'Designer & sole builder',
+    image: 'assets/screens/betrayal.jpg', imageNote: 'Frame from the demo recording: one ruling on all three phones.',
+    demoUrl: 'https://doriru89.github.io/betrayal-gm-demo/play.html' },
+
   // 2026-11-06: sixth card — Ride Compare, public at github.com/doriru89/ride-compare (Android utility Austin built with an AI assistant on his phone; numbers from the repo's README/VALIDATION.md and the LinkedIn draft)
   { id: 'ridecompare', name: 'Ride Compare', kicker: 'Android utility · built by chatting with an AI on the phone itself',
     title: 'Pick a destination once; Uber and Lyft open side by side with the same route',
