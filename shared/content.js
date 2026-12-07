@@ -50,7 +50,7 @@ export const PROJECTS = [
     ],
     tech: ['Python', 'FastAPI', 'React', 'PostgreSQL'],
     year: '2026', role: 'Co-founder & product engineer',
-    image: 'assets/screens/carecost.jpg', demoUrl: 'https://doriru89.github.io/Carecost/start' },
+    image: 'assets/screens/carecost.jpg', demoUrl: 'https://doriru89.github.io/Carecost/' },
 
   { id: 'asteria', name: 'Asteria', kicker: 'Personal AI workbench',
     title: 'An operating system where agents do the volume and I sign the decisions',
@@ -64,7 +64,7 @@ export const PROJECTS = [
     tech: ['Claude Code', 'Python', 'MCP', 'SQLite FTS5 + vectors'],
     year: '2026', role: 'Designer & sole builder',
     image: 'assets/screens/asteria.jpg', imageNote: 'Schematic of the loop; counts read from the repository.',
-    demoUrl: 'https://doriru89.github.io/asteria/demo.html' },   // 2026-11-06: public shell repo github.com/doriru89/asteria; reframed as harness + Chronicle the same night the Chronicle page shipped
+    demoUrl: 'https://doriru89.github.io/asteria/' },   // 2026-11-06: public shell repo github.com/doriru89/asteria; reframed as harness + Chronicle the same night the Chronicle page shipped
 
   // 2026-11-06 Austin: the Chronicle is its own card, set apart from Asteria, because it is the visual for AI coding sessions. Copy from asteria/README.md and chronicle.html (fictional data on the public page).
   { id: 'chronicle', name: 'Chronicle', kicker: "Asteria's visual layer · every AI coding session as a quest",
@@ -112,7 +112,7 @@ export const PROJECTS = [
     imageNote: 'Frames from the demo film: my own photos and 2026 records.',
     demoUrl: 'https://doriru89.github.io/resale-hub/' },
 
-  // 2026-12-06: Betrayal GM, public demo at doriru89.github.io/betrayal-gm-demo (page + play.html); copy from its README. The pill opens the live demo, whose header links back to the page.
+  // 2026-12-06: Betrayal GM, public demo at doriru89.github.io/betrayal-gm-demo (page + play.html); copy from its README. The pill opens the intro page, which links to play.html.
   { id: 'betrayal', name: 'Betrayal GM', kicker: 'Phone app for my board game group · one AI referee, two secret books',
     title: 'One AI referee reads both secret books; each phone shows only its own side',
     impact: 'Three phones, one room · rulings cite the rule and keep the other side’s secrets · a 47-second recording and a live demo',
@@ -125,7 +125,7 @@ export const PROJECTS = [
     tech: ['Vanilla JS', 'Python server', 'Claude Code', 'Playwright + Remotion'],
     year: '2026', role: 'Designer & sole builder',
     image: 'assets/screens/betrayal.jpg', imageNote: 'Frame from the demo recording: one ruling on all three phones.',
-    demoUrl: 'https://doriru89.github.io/betrayal-gm-demo/play.html' },
+    demoUrl: 'https://doriru89.github.io/betrayal-gm-demo/' },
 
   // 2026-11-06: sixth card — Ride Compare, public at github.com/doriru89/ride-compare (Android utility Austin built with an AI assistant on his phone; numbers from the repo's README/VALIDATION.md and the LinkedIn draft)
   { id: 'ridecompare', name: 'Ride Compare', kicker: 'Android utility · built by chatting with an AI on the phone itself',
